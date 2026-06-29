@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <title>Sebastian Urrego - Desarrollador</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+
+    <!-- SECCIÓN 1: Presentación -->
+    <section id="inicio">
+      <h1>Hola, soy <span>Sebastian Urrego</span></h1>
+      <p>Desarrollador de Software | Backend | Node.js | SQL</p>
+      <a href="#contacto">Contáctame</a>
+    </section>
+
+    <!-- SECCIÓN 2: Sobre mí -->
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Tecnólogo en Análisis y Desarrollo de Software con experiencia 
+      en construcción de APIs, dashboards en Power BI y automatización 
+      de procesos. Apasionado por construir soluciones que generen 
+      valor real al negocio.</p>
+    </section>
+
+    <!-- SECCIÓN: Experiencia -->
+<section id="experiencia">
+  <h2>Experiencia</h2>
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="timeline-fecha">Abril 2025 — Actualidad</div>
+      <div class="timeline-contenido">
+        <h3>Aprendiz Operativo</h3>
+        <h4>Choucair Testing</h4>
+        <ul>
+          <li>Diseño y desarrollo de tableros de métricas en Power BI 
+          para equipos de automatización, performance y móviles.</li>
+          <li>Construcción de microservicios en Node.js para procesar 
+          y almacenar datos JSON en SQL Server.</li>
+          <li>Automatización de conversión de Excel a JSON para 
+          alimentar dashboards de métricas.</li>
+          <li>Documentación técnica, manuales de uso y reportes 
+          de avance por proyecto.</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- SECCIÓN 3: Habilidades -->
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>Node.js</li>
+        <li>JavaScript / TypeScript</li>
+        <li>SQL Server / PostgreSQL</li>
+        <li>Power BI</li>
+        <li>Git / GitHub</li>
+        <li>REST APIs</li>
+      </ul>
+    </section>
+
+    <!-- SECCIÓN 4: Proyectos -->
+<section id="proyectos">
+  <h2>Proyectos</h2>
+  <div class="proyectos-grid">
+
+    <div class="card">
+      <h3>API de Gestión de Tareas</h3>
+      <p>API REST completa con autenticación JWT, Node.js, 
+      TypeScript y PostgreSQL. Documentada con Swagger.</p>
+      <div class="tags">
+        <span>Node.js</span>
+        <span>TypeScript</span>
+        <span>PostgreSQL</span>
+      </div>
+      <a href="#" target="_blank">Ver en GitHub →</a>
+    </div>
+
+    <div class="card">
+      <h3>Dashboard de Métricas</h3>
+      <p>Sistema de visualización de métricas de pruebas 
+      automatizadas con Power BI y SQL Server.</p>
+      <div class="tags">
+        <span>Power BI</span>
+        <span>SQL Server</span>
+        <span>Node.js</span>
+      </div>
+      <a href="#" target="_blank">Ver en GitHub →</a>
+    </div>
+
+    <div class="card">
+      <h3>API E-commerce</h3>
+      <p>Backend completo de tienda online con roles, 
+      pagos y gestión de inventario.</p>
+      <div class="tags">
+        <span>Node.js</span>
+        <span>PostgreSQL</span>
+        <span>Docker</span>
+      </div>
+      <a href="#" target="_blank">Ver en GitHub →</a>
+    </div>
+
+  </div>
+</section>
+
+    <!-- SECCIÓN 5: Contacto -->
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p class="contacto-subtitulo">¿Tienes un proyecto o quieres trabajar juntos? Escríbeme.</p>
+
+  <div class="contacto-grid">
+
+    <div class="contacto-info">
+      <div class="contacto-item">
+        <span class="icono">📧</span>
+        <div>
+          <h4>Correo</h4>
+          <p>urregogonzalezsebastian@gmail.com</p>
+        </div>
+      </div>
+      <div class="contacto-item">
+        <span class="icono">📱</span>
+        <div>
+          <h4>Teléfono</h4>
+          <p>+57 3003364112</p>
+        </div>
+      </div>
+      <div class="contacto-item">
+        <span class="icono">📍</span>
+        <div>
+          <h4>Ubicación</h4>
+          <p>Medellín, Colombia</p>
+        </div>
+      </div>
+      <div class="contacto-item">
+        <span class="icono">💼</span>
+        <div>
+          <h4>LinkedIn</h4>
+          <p>linkedin.com/in/sebastian-urrego</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="contacto-form">
+      <input type="text" id="nombre" placeholder="Tu nombre" />
+      <input type="email" id="email" placeholder="Tu correo" />
+      <textarea id="mensaje" rows="5" placeholder="Tu mensaje"></textarea>
+      <button onclick="enviarMensaje()">Enviar mensaje →</button>
+      <p id="form-respuesta"></p>
+    </div>
+
+  </div>
+</section>
+
+    <script src="app.js"></script>
+  </body>
+  <!-- NAVEGACIÓN -->
+<nav id="navbar">
+  <div class="nav-logo">SU</div>
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#habilidades">Habilidades</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+</html>

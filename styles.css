@@ -1,0 +1,341 @@
+/* Reset y base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+/* Secciones */
+section {
+  min-height: 100vh;
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Inicio */
+#inicio {
+  background-color: #0a0a0a;
+}
+
+#inicio h1 {
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+#inicio h1 span {
+  color: #00ff87;
+}
+
+#inicio p {
+  font-size: 20px;
+  color: #aaaaaa;
+  margin-top: 16px;
+}
+
+#inicio a {
+  margin-top: 32px;
+  padding: 14px 32px;
+  background-color: #00ff87;
+  color: #0a0a0a;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 6px;
+  width: fit-content;
+  font-size: 16px;
+}
+
+#inicio a:hover {
+  background-color: #00cc6a;
+}
+
+/* Sobre mí */
+#sobre-mi {
+  background-color: #111111;
+}
+
+#sobre-mi h2 {
+  font-size: 36px;
+  color: #00ff87;
+  margin-bottom: 24px;
+}
+
+#sobre-mi p {
+  font-size: 18px;
+  color: #cccccc;
+  max-width: 700px;
+  line-height: 1.8;
+}
+
+/* Habilidades */
+#habilidades {
+  background-color: #0a0a0a;
+}
+
+#habilidades h2 {
+  font-size: 36px;
+  color: #00ff87;
+  margin-bottom: 32px;
+}
+
+#habilidades ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#habilidades ul li {
+  background-color: #1a1a1a;
+  border: 1px solid #00ff87;
+  color: #00ff87;
+  padding: 10px 24px;
+  border-radius: 100px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Proyectos */
+#proyectos {
+  background-color: #111111;
+}
+
+#proyectos h2 {
+  font-size: 36px;
+  color: #00ff87;
+  margin-bottom: 24px;
+}
+
+#proyectos p {
+  color: #aaaaaa;
+  font-size: 18px;
+}
+
+/* Contacto */
+#contacto {
+  background-color: #111111;
+}
+
+#contacto h2 {
+  font-size: 36px;
+  color: #00ff87;
+  margin-bottom: 12px;
+}
+
+.contacto-subtitulo {
+  color: #aaaaaa;
+  font-size: 17px;
+  margin-bottom: 48px;
+}
+
+.contacto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.contacto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.contacto-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.icono {
+  font-size: 24px;
+  margin-top: 2px;
+}
+
+.contacto-item h4 {
+  font-size: 13px;
+  color: #00ff87;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.contacto-item p {
+  font-size: 15px;
+  color: #cccccc;
+}
+
+/* Formulario */
+.contacto-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 14px 16px;
+  color: #ffffff;
+  font-size: 15px;
+  font-family: 'Segoe UI', sans-serif;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contacto-form input:focus,
+.contacto-form textarea:focus {
+  border-color: #00ff87;
+}
+
+.contacto-form button {
+  background-color: #00ff87;
+  color: #0a0a0a;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contacto-form button:hover {
+  background-color: #00cc6a;
+}
+
+#form-respuesta {
+  font-size: 14px;
+  color: #00ff87;
+  min-height: 20px;
+}
+/* Navbar */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(10, 10, 10, 0.9);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.nav-logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #00ff87;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #aaaaaa;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #00ff87;
+}
+
+.nav-links a.activo {
+  color: #00ff87;
+}
+/* Experiencia */
+#experiencia {
+  background-color: #111111;
+}
+
+#experiencia h2 {
+  font-size: 36px;
+  color: #00ff87;
+  margin-bottom: 48px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  border-left: 2px solid #00ff87;
+  padding-left: 32px;
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: -41px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  background-color: #00ff87;
+  border-radius: 50%;
+}
+
+.timeline-fecha {
+  font-size: 13px;
+  color: #00ff87;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.timeline-contenido h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.timeline-contenido h4 {
+  font-size: 15px;
+  color: #aaaaaa;
+  font-weight: 400;
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+
+.timeline-contenido ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.timeline-contenido ul li {
+  font-size: 15px;
+  color: #cccccc;
+  line-height: 1.7;
+  padding-left: 16px;
+  position: relative;
+}
+
+.timeline-contenido ul li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #00ff87;
+}
